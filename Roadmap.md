@@ -12,9 +12,9 @@ The following table outlines the features supported by this library and their cu
 | File upload progress support | iOS, MacOS | ⚠️ |
 | File download | iOS, MacOS | 🕓 |
 | File download progress support | iOS, MacOS | ⚠️ |
-| SSL Pinning | iOS, MacOS | ⚠️ |
-| Retry Policy | iOS, MacOS | ⚠️ |
-| Background Support | iOS, MacOS | ⚠️ |
+| SSL pinning | iOS, MacOS | ⚠️ |
+| Retry policy | iOS, MacOS | ⚠️ |
+| Background support | iOS, MacOS | ⚠️ |
 
 <br>
 ✅ - Completed<br>
