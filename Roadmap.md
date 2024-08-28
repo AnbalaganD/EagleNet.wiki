@@ -1,5 +1,3 @@
-**Road Map 🎯**
-
 | Feature | Supported Platform | Status |
 | :----------- | :------------: | :-------------:|
 | Basic HTTP request like GET, POST, PUT, DELETE | iOS, MacOS | ✅ |
