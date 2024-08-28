@@ -1,6 +1,4 @@
-We do not follow a strict release cycle. We primarily work on this library in our free time.
-
-The following table outlines the features supported by this library and their current implementation status.
+**Road Map 🎯**
 
 | Feature | Supported Platform | Status |
 | :----------- | :------------: | :-------------:|
@@ -9,15 +7,15 @@ The following table outlines the features supported by this library and their cu
 | Encodable & Decodable support | iOS, MacOS | ✅ |
 | async await support | iOS, MacOS | ✅ |
 | Request & Response interceptor support | iOS, MacOS | ✅ |
-| File upload progress support | iOS, MacOS | ⚠️ |
+| File upload progress support | iOS, MacOS | 🔜 |
 | File download | iOS, MacOS | 🕓 |
-| File download progress support | iOS, MacOS | ⚠️ |
-| SSL pinning | iOS, MacOS | ⚠️ |
-| Retry policy | iOS, MacOS | ⚠️ |
-| Background support | iOS, MacOS | ⚠️ |
+| File download progress support | iOS, MacOS | 🔜 |
+| SSL pinning | iOS, MacOS | 🔜 |
+| Retry policy | iOS, MacOS | 🔜 |
+| Background support | iOS, MacOS | 🔜 |
 
 <br>
 ✅ - Completed<br>
 🕓 - In Progress<br>
-⚠️ - Not yet started
+🔜 - Future Release
 
