@@ -5,7 +5,7 @@
 | Encodable & Decodable support | iOS, MacOS | ✅ |
 | async await support | iOS, MacOS | ✅ |
 | Request & Response interceptor support | iOS, MacOS | ✅ |
-| File upload progress support | iOS, MacOS | 🔜 |
+| File upload progress support | iOS, MacOS | ✅ |
 | File download | iOS, MacOS | 🕓 |
 | File download progress support | iOS, MacOS | 🔜 |
 | SSL pinning | iOS, MacOS | 🔜 |
