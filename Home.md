@@ -4,7 +4,7 @@ Lightweight Swift networking library built on top of URLSession.
 
 ## Features
 - HTTP requests (GET, POST, PUT, DELETE)
-- File uploads with progress tracking
+- File upload/download with progress tracking
 - Request/Response interceptors
 - Async/await support
 
